@@ -1,0 +1,59 @@
+# 密钥与本地环境配置
+.env
+.env.*
+!.env.example
+.streamlit/*
+!.streamlit/config.toml
+.streamlit/secrets.toml
+secrets.toml
+CODEBUDDY.local.md
+*.local.md
+
+# Python 虚拟环境
+.venv/
+venv/
+env/
+
+# Python 缓存与测试缓存
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# 本地数据库及附属文件
+data/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# 日志与调试文件
+*.log
+debug/
+temp/
+tmp/
+
+# Playwright / 浏览器状态
+browser_data/
+playwright-report/
+test-results/
+cookies*.json
+state*.json
+storage_state*.json
+
+# 本地导出与报告
+exports/
+reports/
+*.csv
+*.xlsx
+results.html
+
+# 其他系统文件
+.DS_Store
+Thumbs.db
+
+# 公开快照：旧版 Playwright 脚本仅保留在本地完整历史中
+legacy/
